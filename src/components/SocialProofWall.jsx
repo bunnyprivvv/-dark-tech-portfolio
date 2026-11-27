@@ -77,7 +77,7 @@ const SocialProofWall = () => {
       style={{
         position: 'relative',
         padding: '8rem 2rem',
-        background: 'linear-gradient(180deg, transparent, rgba(10, 14, 22, 0.9) 30%, rgba(10, 14, 22, 0.9) 70%, transparent)',
+        background: 'linear-gradient(180deg, transparent, rgba(6, 8, 13, 0.75) 30%, rgba(6, 8, 13, 0.75) 70%, transparent)',
         overflow: 'hidden',
       }}
     >
@@ -158,12 +158,12 @@ const ProofCard = ({ item, setCursorState, playSynthSound }) => {
       }}
       onMouseLeave={() => setCursorState('default')}
       style={{
-        background: 'rgba(14, 18, 28, 0.85)',
-        border: '1px solid rgba(255, 255, 255, 0.08)',
+        background: 'rgba(11, 15, 24, 0.85)',
+        border: '1px solid rgba(0, 229, 255, 0.12)',
         borderRadius: '16px',
         padding: '2rem',
         backdropFilter: 'blur(20px)',
-        boxShadow: '0 10px 30px rgba(0, 0, 0, 0.6)',
+        boxShadow: '0 12px 35px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.04)',
         position: 'relative',
         transition: 'border-color 0.3s ease, box-shadow 0.3s ease',
       }}

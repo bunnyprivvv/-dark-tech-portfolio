@@ -80,7 +80,7 @@ const HowIWorkProcess = () => {
       style={{
         position: 'relative',
         height: '350vh', // Pinned scroll track
-        background: '#090B10',
+        background: 'transparent',
       }}
     >
       {/* Sticky Viewport */}

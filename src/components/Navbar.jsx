@@ -12,10 +12,10 @@ const Navbar = () => {
         left: 0,
         right: 0,
         zIndex: 1000,
-        background: 'rgba(15, 19, 28, 0.85)',
+        background: 'rgba(7, 10, 16, 0.82)',
         backdropFilter: 'blur(16px)',
         WebkitBackdropFilter: 'blur(16px)',
-        borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+        borderBottom: '1px solid rgba(0, 229, 255, 0.12)',
         padding: '0.9rem 2rem',
       }}
     >
@@ -144,8 +144,9 @@ const Navbar = () => {
               onMouseEnter={() => { setCursorState('hover'); playSynthSound('hover'); }}
               onMouseLeave={() => setCursorState('default')}
               style={{
-                background: 'linear-gradient(135deg, #0077b5, #00a0dc)',
-                color: '#ffffff',
+                background: 'rgba(0, 229, 255, 0.08)',
+                border: '1px solid rgba(0, 229, 255, 0.3)',
+                color: 'var(--color-neon-blue)',
                 padding: '0.45rem 0.85rem',
                 borderRadius: '8px',
                 fontSize: '0.85rem',
@@ -153,7 +154,7 @@ const Navbar = () => {
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.4rem',
-                boxShadow: '0 4px 12px rgba(0, 119, 181, 0.3)',
+                boxShadow: '0 0 14px rgba(0, 229, 255, 0.12)',
                 transition: 'all 0.2s ease',
               }}
             >

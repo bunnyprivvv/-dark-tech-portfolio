@@ -87,8 +87,8 @@ const ContactForm = () => {
             onMouseEnter={() => setCursorState('hover')}
             onMouseLeave={() => setCursorState('default')}
             style={{
-              background: 'rgba(0, 119, 181, 0.1)',
-              border: '1px solid rgba(0, 119, 181, 0.3)',
+              background: 'rgba(0, 229, 255, 0.05)',
+              border: '1px solid rgba(0, 229, 255, 0.25)',
               borderRadius: '12px',
               padding: '1.25rem',
               display: 'flex',
@@ -98,11 +98,11 @@ const ContactForm = () => {
               color: '#ffffff'
             }}
           >
-            <div style={{ width: '42px', height: '42px', borderRadius: '10px', background: 'rgba(0, 119, 181, 0.25)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#00a0dc' }}>
+            <div style={{ width: '42px', height: '42px', borderRadius: '10px', background: 'rgba(0, 229, 255, 0.12)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--color-neon-blue)' }}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.75a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9z"/></svg>
             </div>
             <div>
-              <div style={{ fontSize: '0.8rem', color: '#38bdf8', textTransform: 'uppercase', letterSpacing: '1px' }}>LinkedIn Profile</div>
+              <div style={{ fontSize: '0.8rem', color: 'var(--color-neon-blue)', textTransform: 'uppercase', letterSpacing: '1px' }}>LinkedIn Profile</div>
               <div style={{ fontWeight: '600', fontSize: '0.95rem' }}>shagunduttsharma</div>
             </div>
           </a>

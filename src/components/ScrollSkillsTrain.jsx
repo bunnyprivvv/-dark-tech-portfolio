@@ -116,7 +116,7 @@ const ScrollSkillsTrain = () => {
       style={{
         position: 'relative',
         height: '350vh', // Provides ample scroll distance to scrub the train
-        background: '#080A10',
+        background: 'transparent',
       }}
     >
       {/* Sticky container that stays locked on screen during scroll */}

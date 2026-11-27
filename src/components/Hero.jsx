@@ -92,17 +92,17 @@ const Hero = () => {
             onMouseLeave={() => setCursorState('default')}
             style={{ 
               padding: '1rem 1.8rem', 
-              background: 'linear-gradient(135deg, #0077b5, #00a0dc)', 
-              color: '#ffffff',
+              background: 'rgba(0, 229, 255, 0.08)', 
+              color: 'var(--color-neon-blue)',
               borderRadius: '8px',
               fontFamily: 'var(--font-heading)',
               fontWeight: '600',
               fontSize: '1rem',
-              border: 'none',
+              border: '1px solid rgba(0, 229, 255, 0.3)',
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.5rem',
-              boxShadow: '0 4px 15px rgba(0, 119, 181, 0.35)',
+              boxShadow: '0 0 15px rgba(0, 229, 255, 0.15)',
               transition: 'all 0.3s ease',
               cursor: 'pointer'
             }}

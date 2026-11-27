@@ -60,16 +60,17 @@ const TerminalCLI = () => {
       style={{
         marginTop: '3rem',
         padding: '1.5rem',
-        background: 'rgba(28, 29, 33, 0.95)',
-        border: '1px solid var(--color-neon-blue)',
-        borderRadius: '8px',
+        background: 'rgba(7, 10, 16, 0.95)',
+        border: '1px solid rgba(0, 229, 255, 0.28)',
+        borderRadius: '12px',
         fontFamily: 'monospace',
         color: 'var(--color-neon-blue)',
         height: '250px',
         overflowY: 'auto',
         display: 'flex',
         flexDirection: 'column',
-        boxShadow: 'inset 0 0 20px var(--color-neon-glow-06)'
+        boxShadow: '0 12px 35px rgba(0, 0, 0, 0.7), inset 0 0 25px rgba(0, 229, 255, 0.05)',
+        backdropFilter: 'blur(16px)',
       }}
     >
       <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>
